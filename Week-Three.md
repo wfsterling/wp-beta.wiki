@@ -12,7 +12,7 @@ GraphQL was chosen to be our storage solution for work items, profiles and histo
 For MVP we will demonstrate how we will onboard someone who is homeless into the system. Then we will demonstrate using the token at a partner location within the city. This will allow us to iterate with a limited number of users and vendors as we learn from their experience. Traditional online surveys, follow-up interviews with vendors and users will guide delivery and lay the foundation of support for the homeless at large, the non-profits doing good work in this space, and the various agencies governing the space.
 
 ## WolfPack Tokens
-[[/blob/master/src/images/IMG_5619.JPG|WolfPack Token Front]]
+[[../../../blob/master/src/images/IMG_5619.JPG|WolfPack Token Front]]
 ![WolfPack Token Back](/blob/master/src/images/IMG_5620.JPG)
 It was decided to use ETH to create **WolfPack Tokens** as a 'stable coin' for transactions. Using common language and conventions is important to remove the barrier of entry into the crypto space. The stable coin approach will allow existing conventions to ease adoption. While we acknowledge ETH is not a stable coin, nor, is WolfPack, this demonstrates the use of _future_ options such as DAI and the advantages of de-finance pools.
 
