@@ -21,7 +21,7 @@ The **Onboarding** process of users is done **in person.** To be clear, WolfPack
 
 **WolfPack will Onboard users upon completion of their first job.** This first earning is intended to be simple, informative, and reciprocal. It also feeds into human-centered design, the backbone of the WolfPack approach. An "Alpha Wolf" or team member will use the WolfPack platform to initialize a new WolfPack Token by _'registering'_ the token with a new user. The physical token is an Ethereum address previously created and stored on the WolfPack Platform. Initialization requires the token address (QR Code), an email address, and a 4 digit PIN.
 
-## Marketing Tests:
+## Marketing and Crowdsourcing
 Our MVP will be self-financed, but we will look to crowdsourcing for future and larger rollouts. Knowledge gained from the initial rollout, can then be used in marketing videos and the WolfPack website to support the crowdsourcing and platform in general. 
 
 The WolfPack team is experienced in creating and crafting marketing materials of all kinds. From previously successful crowdsourcing campaigns to commercials, websites, and social media campaigns, we are prepared to create engaging, passionate content that changes perspectives. We are disruptors, but we understand the complexity of the space, from technology, to government, to partnerships. Engrained in our approach is collaboration, partnerships, and community.
