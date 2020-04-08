@@ -5,8 +5,8 @@ Designs for Wolfpack originated here:
 
 Explorations this week centered on the use of **GraphQL, ETH, WolfPack Tokens,** and **Onboarding**. 
 
-## GraphQL
-GraphQL was chosen to be our storage solution for work items, profiles and history. 
+## Graph
+Graph was chosen to be our storage solution for work items, profiles and history. 
 
 ## MVP
 For MVP we will demonstrate how we will onboard someone who is homeless into the system. Then we will demonstrate using the token at a partner location within the city. This will allow us to iterate with a limited number of users and vendors as we learn from their experience. Traditional online surveys, follow-up interviews with vendors and users will guide delivery and lay the foundation of support for the homeless at large, the non-profits doing good work in this space, and the various agencies governing the space.
